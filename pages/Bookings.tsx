@@ -130,7 +130,7 @@ export const Bookings = () => {
               </div>
               <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-2xl flex items-center gap-3">
                  <Info size={16} className="text-sun-600" />
-                 <p className="text-[9px] font-black text-slate-400 uppercase text-left">Safety window cancellation (>24h) awards full capital refund to wallet.</p>
+                 <p className="text-[9px] font-black text-slate-400 uppercase text-left">Safety window cancellation ((&gt;24h)) awards full capital refund to wallet.</p>
               </div>
               <div className="space-y-4">
                  <button onClick={handleCancelProtocol} className="w-full bg-red-600 text-white py-6 rounded-3xl font-black text-xs uppercase tracking-[0.3em] shadow-xl active:scale-95 transition-all">AUTHORIZE TERMINATION</button>
